@@ -3,7 +3,7 @@
 <rect width="1000" height="260" rx="14" fill="#10181d"/>
 <text x="48" y="128" font-size="68" font-weight="700" letter-spacing="-2" fill="#f3ede2">Alen Junuzi</text>
 <text x="51" y="172" font-size="27" fill="#a9b4b8">Computer Science student</text>
-<text x="51" y="206" font-size="27" fill="#a9b4b8">FH Wiener Neustadt, Austria</text>
+<text x="51" y="206" font-size="27" fill="#a9b4b8">Hochschule Wiener Neustadt, Austria</text>
 <path d="M600 130L690 62" stroke="#34444c" stroke-width="2"/>
 <path d="M600 130L690 198" stroke="#34444c" stroke-width="2"/>
 <path d="M690 62L790 40" stroke="#34444c" stroke-width="2"/>

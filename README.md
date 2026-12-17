@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/banner.svg" alt="Alen Junuzi, Computer Science student at FH Wiener Neustadt, Austria" width="100%">
+  <img src="assets/banner.svg" alt="Alen Junuzi, Computer Science student at Hochschule Wiener Neustadt, Austria" width="100%">
 </p>
 
 I learn computer science by building things: small C and Python programs, web pages, and currently a full website for a local restaurant. Software development and systems & networking interest me most. Cybersecurity, data and AI are next on my list.
