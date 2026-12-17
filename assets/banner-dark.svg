@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t d"><title id="t">Alen Junuzi, Computer Science student</title><desc id="d">A breadth-first search lights up a small graph, level by level.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.t{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}@keyframes n0{0%,6.7%{fill:#1b272e;stroke:#34444c}10.6%,88%{fill:#ff8f43;stroke:#ff8f43}97%,100%{fill:#1b272e;stroke:#34444c}}.n0{animation:n0 9s ease-out infinite}@keyframes n1{0%,16.7%{fill:#1b272e;stroke:#34444c}20.6%,88%{fill:#ff8f43;stroke:#ff8f43}97%,100%{fill:#1b272e;stroke:#34444c}}.n1{animation:n1 9s ease-out infinite}@keyframes e1{0%,10.6%{stroke-dashoffset:1;opacity:1}17.2%,88%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}.e1{animation:e1 9s ease-in-out infinite}@keyframes n2{0%,26.7%{fill:#1b272e;stroke:#34444c}30.6%,88%{fill:#ff8f43;stroke:#ff8f43}97%,100%{fill:#1b272e;stroke:#34444c}}.n2{animation:n2 9s ease-out infinite}@keyframes e2{0%,20.6%{stroke-dashoffset:1;opacity:1}27.2%,88%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}.e2{animation:e2 9s ease-in-out infinite}@keyframes n3{0%,36.7%{fill:#1b272e;stroke:#34444c}40.6%,88%{fill:#ff8f43;stroke:#ff8f43}97%,100%{fill:#1b272e;stroke:#34444c}}.n3{animation:n3 9s ease-out infinite}@keyframes e3{0%,30.6%{stroke-dashoffset:1;opacity:1}37.2%,88%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}.e3{animation:e3 9s ease-in-out infinite}@keyframes n4{0%,46.7%{fill:#1b272e;stroke:#34444c}50.6%,88%{fill:#ff8f43;stroke:#ff8f43}97%,100%{fill:#1b272e;stroke:#34444c}}.n4{animation:n4 9s ease-out infinite}@keyframes e4{0%,40.6%{stroke-dashoffset:1;opacity:1}47.2%,88%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}.e4{animation:e4 9s ease-in-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1000" height="260" rx="14" fill="#10181d"/>
+<text x="48" y="128" font-size="68" font-weight="700" letter-spacing="-2" fill="#f3ede2">Alen Junuzi</text>
+<text x="51" y="172" font-size="27" fill="#a9b4b8">Computer Science student</text>
+<text x="51" y="206" font-size="27" fill="#a9b4b8">FH Wiener Neustadt, Austria</text>
+<path d="M600 130L690 62" stroke="#34444c" stroke-width="2"/>
+<path d="M600 130L690 198" stroke="#34444c" stroke-width="2"/>
+<path d="M690 62L790 40" stroke="#34444c" stroke-width="2"/>
+<path d="M690 62L796 130" stroke="#34444c" stroke-width="2"/>
+<path d="M690 198L796 130" stroke="#34444c" stroke-width="2"/>
+<path d="M690 198L782 222" stroke="#34444c" stroke-width="2"/>
+<path d="M790 40L890 86" stroke="#34444c" stroke-width="2"/>
+<path d="M796 130L890 86" stroke="#34444c" stroke-width="2"/>
+<path d="M796 130L892 186" stroke="#34444c" stroke-width="2"/>
+<path d="M782 222L892 186" stroke="#34444c" stroke-width="2"/>
+<path d="M890 86L962 134" stroke="#34444c" stroke-width="2"/>
+<path d="M892 186L962 134" stroke="#34444c" stroke-width="2"/>
+<path class="t e1" pathLength="1" d="M600 130L690 62" stroke="#ff8f43"/>
+<path class="t e1" pathLength="1" d="M600 130L690 198" stroke="#ff8f43"/>
+<path class="t e2" pathLength="1" d="M690 62L790 40" stroke="#ff8f43"/>
+<path class="t e2" pathLength="1" d="M690 62L796 130" stroke="#ff8f43"/>
+<path class="t e2" pathLength="1" d="M690 198L782 222" stroke="#ff8f43"/>
+<path class="t e3" pathLength="1" d="M790 40L890 86" stroke="#ff8f43"/>
+<path class="t e3" pathLength="1" d="M796 130L892 186" stroke="#ff8f43"/>
+<path class="t e4" pathLength="1" d="M890 86L962 134" stroke="#ff8f43"/>
+<circle class="n0" cx="600" cy="130" r="16" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n1" cx="690" cy="62" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n1" cx="690" cy="198" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n2" cx="790" cy="40" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n2" cx="796" cy="130" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n2" cx="782" cy="222" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n3" cx="890" cy="86" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n3" cx="892" cy="186" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+<circle class="n4" cx="962" cy="134" r="13" fill="#ff8f43" stroke="#ff8f43" stroke-width="2.5"/>
+</svg>

@@ -1,43 +1,42 @@
-# Hi, I'm Alen 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Alen Junuzi, Computer Science student at FH Wiener Neustadt, Austria" width="100%">
+</picture>
 
-**Computer Science student @ FH Wiener Neustadt, Austria**
+I learn computer science by building things: small C and Python programs, web pages, and currently a full website for a local restaurant. Software development and systems & networking interest me most. Cybersecurity, data and AI are next on my list.
 
-I'm building a solid foundation in computer science and learning by working on real projects. I'm most interested in software development and in systems & networking, and I'm curious about cybersecurity, data and AI.
+**Looking for my first professional experience in IT.** [Connect with me on LinkedIn](https://www.linkedin.com/in/alen-junuzi-83b683445/)
 
-## 🍕 Currently building
+## Now building
 
-**Restaurant website with a reservation system**<br>
-A digital menu, a reservation form and a protected team view for a local restaurant. It's still in development and the repository is private for now. I define the requirements and make the decisions, and I build it with the help of OpenAI Codex.
+### Restaurant website with a reservation system
+
+Guests browse a digital menu and request a table. The team confirms or declines each request through a protected link, and every request is stored in PostgreSQL.
 
 `Astro` `JavaScript` `Node.js` `PostgreSQL`
 
-## 📂 Learning projects
+*In development, private repository. I define the requirements and make the decisions; the code is written largely with OpenAI Codex.*
 
-| Project | What's inside |
+## Try these
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Conway's Game of Life**](https://github.com/godlyy06/python-projects/tree/main/conways-game) | Place patterns, edit cells or play a population challenge in the terminal | Python |
+| [**Caesar cipher**](https://github.com/godlyy06/python-projects/tree/main/caeser-cypher) | Encodes and decodes messages | Python |
+| [**Smart garden menu**](https://github.com/godlyy06/beginner-c-programs/tree/main/smart-garden-menu) | Controls a garden robot and watering from a console menu | C |
+| [**Binary converter**](https://github.com/godlyy06/beginner-c-programs/tree/main/binary-converter) | Converts positive whole numbers to binary | C |
+| [**Job application form**](https://github.com/godlyy06/web-development-projects/tree/main/Job-Application-Form) | A styled form with validation and focus states | HTML, CSS |
+
+More in [C](https://github.com/godlyy06/beginner-c-programs), [Python](https://github.com/godlyy06/python-projects) and [web development](https://github.com/godlyy06/web-development-projects).
+
+## Currently learning
+
+| Computer science | Systems & data |
 | --- | --- |
-| [Beginner C Programs](https://github.com/godlyy06/beginner-c-programs) | Small programs from learning programming fundamentals |
-| [Web Development Projects](https://github.com/godlyy06/web-development-projects) | My progress with HTML, CSS and responsive design |
-| [Python Projects](https://github.com/godlyy06/python-projects) | Small programs from learning Python |
+| Algorithms & Data Structures | Databases & SQL |
+| System Design | Computer Systems & Networking |
 
-## 🌱 Currently learning
-
-- **Algorithms & Data Structures**
-- **System Design**
-- **Databases & SQL**
-- **Computer Systems & Networking**
-
-**Languages & tools**
-
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## 🎯 Next goal
-
-Gaining my first professional experience in IT.
-
-## 📫 Let's connect
-
-[LinkedIn](https://www.linkedin.com/in/alen-junuzi-83b683445/)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,py,html,css,js,postgres,git,linux,vscode&theme=dark">
+  <img src="https://skillicons.dev/icons?i=c,py,html,css,js,postgres,git,linux,vscode&theme=light" alt="Tools I use and learn: C, Python, HTML, CSS, JavaScript, PostgreSQL, Git, Linux and VS Code">
+</picture>
