@@ -21,6 +21,13 @@ A digital menu, a reservation form and a protected team view for a local restaur
 
 ## 🌱 Currently learning
 
+- **Algorithms & Data Structures**
+- **System Design**
+- **Databases & SQL**
+- **Computer Systems & Networking**
+
+**Languages & tools**
+
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
