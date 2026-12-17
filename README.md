@@ -1,67 +1,36 @@
-# Hey, my name is Alen 👋
+# Hi, I'm Alen 👋
 
-### Computer Science Student @ FH Wiener Neustadt
+**Computer Science student @ FH Wiener Neustadt, Austria**
 
-I'm currently building a strong foundation in computer science while exploring
-different areas of IT through my studies and personal projects.
+I'm building a solid foundation in computer science and learning by working on real projects. I'm most interested in software development and in systems & networking, and I'm curious about cybersecurity, data and AI.
 
-I'm especially interested in **software development, systems & networking,
-cybersecurity, and data & AI**.
+## 🍕 Currently building
 
----
+**Restaurant website with a reservation system**<br>
+A digital menu, a reservation form and a protected team view for a local restaurant. It's still in development and the repository is private for now. I define the requirements and make the decisions, and I build it with the help of OpenAI Codex.
 
-## 🧑‍💻 Currently Learning
+`Astro` `JavaScript` `Node.js` `PostgreSQL`
 
-- 💻 **C** — programming fundamentals
-- 🐍 **Python** — currently learning
-- 🌐 **Responsive Web Design** — freeCodeCamp
-- 🔧 **Git & GitHub** — version control and project workflows
-- 🖥️ **Computer Systems & Networking**
-- 🗄️ **Databases & SQL**
+## 📂 Learning projects
 
----
+| Project | What's inside |
+| --- | --- |
+| [Beginner C Programs](https://github.com/godlyy06/beginner-c-programs) | Small programs from learning programming fundamentals |
+| [Web Development Projects](https://github.com/godlyy06/web-development-projects) | My progress with HTML, CSS and responsive design |
+| [Python Projects](https://github.com/godlyy06/python-projects) | Small programs from learning Python |
 
-## 🚀 Projects
+## 🌱 Currently learning
 
-### 🔹 Beginner C Programs
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML & CSS](https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-A growing collection of small C programs created while learning programming fundamentals and experimenting with C.
+## 🎯 Next goal
 
-➡️ [View repository](https://github.com/godlyy06/beginner-c-programs)
+Gaining my first professional experience in IT.
 
-### 🌐 Web Development Projects
+## 📫 Let's connect
 
-A collection of web development projects documenting my progress with HTML, CSS, responsive design, and other web technologies.
-
-➡️ [View repository](https://github.com/godlyy06/web-development-projects)
-
-### 🐍 Python Projects
-
-A collection of small Python programs and projects I'm building while learning Python and exploring its applications.
-
-➡️ [View repository](https://github.com/godlyy06/python-projects)
-
-> More projects are coming as I progress through my studies and continue learning.
-
----
-
-## 🔎 Areas of Interest
-
-`Software Development` · `Systems & Networking` · `Cybersecurity` · `Data & AI`
-
----
-
-## 🎯 Current Goals
-
-- Build a strong foundation in computer science
-- Develop practical projects alongside my studies
-- Explore different areas of IT
-- Expand my knowledge beyond university coursework
-- Gain my first professional experience in IT
-
----
-
-### 📫 Let's connect
-
-I'm always interested in learning, building new things, and connecting with
-others in tech.
+[LinkedIn](https://www.linkedin.com/in/alen-junuzi-83b683445/)
