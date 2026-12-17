@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Alen Junuzi, Computer Science student at FH Wiener Neustadt, Austria" width="100%">
-</picture>
+<p>
+  <img src="assets/banner.svg" alt="Alen Junuzi, Computer Science student at FH Wiener Neustadt, Austria" width="100%">
+</p>
 
 I learn computer science by building things: small C and Python programs, web pages, and currently a full website for a local restaurant. Software development and systems & networking interest me most. Cybersecurity, data and AI are next on my list.
 
@@ -36,7 +35,6 @@ More in [C](https://github.com/godlyy06/beginner-c-programs), [Python](https://g
 | Algorithms & Data Structures | Databases & SQL |
 | System Design | Computer Systems & Networking |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,py,html,css,js,postgres,git,linux,vscode&theme=dark">
-  <img src="https://skillicons.dev/icons?i=c,py,html,css,js,postgres,git,linux,vscode&theme=light" alt="Tools I use and learn: C, Python, HTML, CSS, JavaScript, PostgreSQL, Git, Linux and VS Code">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,py,html,css,js,postgres,git,linux,vscode&theme=dark" alt="Tools I use and learn: C, Python, HTML, CSS, JavaScript, PostgreSQL, Git, Linux and VS Code">
+</p>
